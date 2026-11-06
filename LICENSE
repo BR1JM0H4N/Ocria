@@ -1,0 +1,192 @@
+OCRIA-NANO MODEL LICENSE
+Version 1.0 — DRAFT, NOT FOR RELEASE
+
+[DRAFT NOTES — delete this block before release]
+- Family: Responsible AI License (OpenRAIL-M style): broad grants, plus use-based
+  restrictions that travel with the Model and its derivatives.
+- Items marked [DECISION] are business choices left open; items marked [REVIEW]
+  need legal review. This draft has not been reviewed by counsel.
+- Scope: the model weights and configuration files distributed as the
+  "ocria-nano" package (detector, line router, text recognizers, TableNet and
+  their charset / metadata files). It does NOT cover LiteParse (Apache-2.0) or
+  ONNX Runtime (MIT, Microsoft), which keep their own licenses.
+[END DRAFT NOTES]
+
+Copyright (c) 2026 LlamaIndex, Inc. [REVIEW: legal entity name]
+
+PLEASE READ THESE TERMS BEFORE DOWNLOADING OR USING THE MODEL. BY DOWNLOADING,
+REPRODUCING, DISTRIBUTING OR USING THE MODEL OR A DERIVATIVE OF THE MODEL, YOU
+AGREE TO THESE TERMS. IF YOU ACCEPT THEM ON BEHALF OF AN ORGANIZATION, "YOU"
+MEANS THAT ORGANIZATION AND YOU CONFIRM YOU MAY BIND IT. IF YOU DO NOT AGREE,
+DO NOT DOWNLOAD OR USE THE MODEL.
+
+
+SECTION I. DEFINITIONS
+
+1.1 "License" means these terms and conditions, including Attachment A.
+
+1.2 "Licensor" means LlamaIndex, Inc. and its affiliates. [REVIEW]
+
+1.3 "Model" means the machine-learning model weights, parameters and
+    accompanying configuration, vocabulary and metadata files distributed by
+    Licensor under the name "ocria-nano", in any version, together with this
+    License.
+
+1.4 "Derivative of the Model" means any modification of the Model, any model
+    built on or initialized from the Model's weights (including by fine-tuning,
+    pruning, quantization or merging), and any model trained on Output of the
+    Model or on activations, logits or intermediate representations of the
+    Model for the purpose of reproducing or approximating its behaviour (for
+    example, distillation).
+
+1.5 "Output" means the text, structure, coordinates, scores and other results
+    produced by running the Model.
+
+1.6 "Distribute" means to make the Model or a Derivative of the Model available
+    to any third party, including by copying, publishing, bundling it with
+    software, or hosting it so that third parties can use it remotely (for
+    example, as part of a hosted or software-as-a-service product).
+
+1.7 "Commercial Use" means any use of the Model, a Derivative of the Model, or
+    Output in connection with a product, service or activity intended for or
+    directed toward commercial advantage or monetary compensation, including
+    internal business operations.
+
+1.8 "Affiliate" means any entity that controls, is controlled by, or is under
+    common control with a party, where "control" means ownership of more than
+    50% of the voting interests or the power to direct its management.
+
+
+SECTION II. GRANTS
+
+2.1 Copyright license. Subject to this License, Licensor grants You a
+    worldwide, non-exclusive, no-charge, royalty-free license to use,
+    reproduce, modify, create Derivatives of, publicly display, and Distribute
+    the Model and Derivatives of the Model.
+
+2.2 Patent license. Subject to this License, Licensor grants You a worldwide,
+    non-exclusive, no-charge, royalty-free patent license under patent claims
+    owned or licensable by Licensor that are necessarily infringed by the Model
+    alone, to make, have made, use, import and otherwise transfer the Model and
+    Derivatives of the Model. If You start patent litigation (including a
+    cross-claim or counterclaim) alleging that the Model or a Derivative of the
+    Model infringes a patent, all patent licenses granted to You under this
+    License end on the date that litigation is filed.
+
+2.3 Reserved rights. All rights not expressly granted are reserved. No license
+    is granted to Licensor's trademarks, trade names or logos (see 4.2).
+
+
+SECTION III. CONDITIONS
+
+3.1 Use restrictions. You may not use the Model, a Derivative of the Model, or
+    Output in any way restricted by Attachment A. You must require anyone to
+    whom You Distribute the Model or a Derivative of the Model, and any user
+    of a product or service through which You make it available, to comply
+    with Attachment A.
+
+3.2 Distribution. If You Distribute the Model or a Derivative of the Model, You
+    must:
+    (a) include a copy of this License, or a clearly visible link to it;
+    (b) keep all copyright, license and attribution notices that came with the
+        Model;
+    (c) state prominently that You modified it, if You did; and
+    (d) make the use restrictions of Attachment A an enforceable condition of
+        any terms under which You Distribute it.
+    You may offer Derivatives of the Model under additional or different terms
+    of your own, provided those terms are no less restrictive than Attachment
+    A and do not conflict with this License.
+
+3.3 Output. Licensor claims no rights in Output. You are responsible for
+    Output and for how You use it, which must not violate Attachment A.
+    [DECISION: Indra's license applies its share-alike terms to Output as
+    well. This draft deliberately does not: OCR output is largely the text of
+    the user's own documents, and claiming it would deter adoption. Keep as
+    is, or extend to Output?]
+
+3.4 Attribution. Products or services that make the Model or a Derivative of
+    the Model available to third parties must state in their documentation or
+    notices that they include "ocria-nano by LlamaIndex", with a link to this
+    License. Attribution must not suggest that Licensor endorses You or Your
+    product.
+
+
+SECTION IV. OTHER PROVISIONS
+
+4.1 Updates. Licensor may publish new versions of the Model and of this
+    License. Each version of the Model is governed by the License distributed
+    with it. [REVIEW: Indra's license also reserves a right to restrict use
+    "remotely". This draft omits that: the Model runs fully locally and
+    LiteParse makes no network calls when using it.]
+
+4.2 Trademarks. This License does not permit You to use Licensor's names,
+    trademarks, service marks or logos, except as required for the attribution
+    in 3.4 and for describing the origin of the Model.
+
+4.3 Disclaimer of warranty. THE MODEL IS PROVIDED "AS IS", WITHOUT WARRANTIES OR
+    CONDITIONS OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING ANY WARRANTIES OF
+    TITLE, NON-INFRINGEMENT, MERCHANTABILITY OR FITNESS FOR A PARTICULAR
+    PURPOSE. OCR AND DOCUMENT-PARSING OUTPUT MAY BE INCOMPLETE OR INCORRECT. YOU
+    ARE SOLELY RESPONSIBLE FOR DETERMINING WHETHER THE MODEL AND ITS OUTPUT ARE
+    SUITABLE FOR YOUR USE.
+
+4.4 Limitation of liability. TO THE MAXIMUM EXTENT PERMITTED BY LAW, IN NO
+    EVENT WILL LICENSOR BE LIABLE FOR ANY DIRECT, INDIRECT, SPECIAL,
+    INCIDENTAL, CONSEQUENTIAL OR OTHER DAMAGES ARISING FROM THIS LICENSE OR
+    FROM THE USE OF OR INABILITY TO USE THE MODEL OR OUTPUT, EVEN IF ADVISED OF
+    THE POSSIBILITY OF SUCH DAMAGES.
+
+4.5 Termination. This License ends automatically if You breach it. If You cure
+    the breach within 30 days of becoming aware of it, Your rights are
+    reinstated unless Licensor has notified You of termination in the
+    meantime. Sections 3.1, 4.3, 4.4 and 4.6 survive termination.
+
+4.6 Governing law. This License is governed by the laws of [DECISION/REVIEW:
+    jurisdiction, e.g. the State of California], without regard to its
+    conflict-of-law rules.
+
+4.7 Severability. If any provision is held unenforceable, the rest of this
+    License remains in effect.
+
+4.8 Other licenses. Commercial licenses on other terms, including for uses
+    restricted by Attachment A, may be available from Licensor at
+    [DECISION: contact URL or email].
+
+
+ATTACHMENT A — USE RESTRICTIONS
+
+You agree not to use the Model, any Derivative of the Model, or Output:
+
+A.1 Law. In any way that violates applicable law or regulation, or that
+    infringes or misappropriates the intellectual property or privacy rights
+    of others.
+
+A.2 Commercial scale. [DECISION: thresholds and whether to include at all.
+    Indra uses USD 20M for both revenue and funding.]
+    For Commercial Use if You, together with Your Affiliates:
+    (a) had more than USD [20,000,000] in gross revenue in the preceding
+        twelve months; or
+    (b) have raised more than USD [20,000,000] in total equity or debt
+        financing;
+    unless Your use is limited to personal use, non-commercial research,
+    education, or evaluation of the Model. Organizations above these
+    thresholds may obtain a commercial license under 4.8.
+
+A.3 Competing services. [DECISION: include or drop.] To provide, or to build a
+    Derivative of the Model for, a hosted document-parsing, OCR or
+    data-extraction product or service that is offered to third parties and
+    competes with a product or service of Licensor (including LlamaParse and
+    LlamaCloud), without a separate license from Licensor. Using the Model
+    inside Your own products or workflows, including commercial ones within
+    A.2, is not restricted by this clause.
+
+A.4 Model replication. To train, distill or improve another model that is
+    offered to third parties as a substitute for the Model, using Output or
+    the Model's internal representations, except a Derivative of the Model
+    that is itself distributed under this License.
+
+A.5 Harmful uses. To surveil, track or identify individuals from documents
+    without a lawful basis; or to make automated decisions with legal or
+    similarly significant effects on individuals (for example, about
+    employment, credit, housing or access to essential services) without
+    meaningful human review. [DECISION: keep, trim or extend this list.]
