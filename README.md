@@ -1,5 +1,5 @@
 ---
-library_name: onnx
+library_name: liteparse
 pipeline_tag: image-to-text
 license: other
 license_name: ocria-nano-1-license
