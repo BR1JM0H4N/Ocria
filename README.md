@@ -28,6 +28,7 @@ tags:
 <p align="center">
   <a href="https://www.llamaindex.ai/ocria/ocria-nano-1-report.pdf">Technical report</a> ·
   <a href="https://www.llamaindex.ai/blog/introducing-ocria-nano-1">Blog post</a> ·
+  <a href="https://developers.llamaindex.ai/liteparse/guides/ocria-nano/">Docs</a> ·
   <a href="https://github.com/run-llama/liteparse">LiteParse</a> ·
   <a href="https://huggingface.co/llamaindex/OCRia-1">OCRia-1</a> ·
   <a href="https://github.com/run-llama/ParseBench">ParseBench</a>
