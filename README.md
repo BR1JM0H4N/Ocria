@@ -153,7 +153,7 @@ The OCR stack is 3.9M parameters. LiteParse runs the ONNX models on ONNX Runtime
 
 ## Benchmarks
 
-Results from the [technical report](https://www.llamaindex.ai/ocria/ocria-nano-1-report.pdf). Every local system runs on
+Results from the [technical report](https://arxiv.org/abs/2611.38018). Every local system runs on
 the same 16-vCPU machine and throughput is measured on 300 random ParseBench pages, with one worker per core.
 
 | System (CPU) | ParseBench-2 | OmniParseBench | ParseBench-1 | olmOCR-bench | BHL CER ↓ | pages/s |
