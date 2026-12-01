@@ -26,7 +26,7 @@ tags:
 <h1 align="center">OCRia-nano-1</h1>
 
 <p align="center">
-  <a href="https://www.llamaindex.ai/ocria/ocria-nano-1-report.pdf">Technical report</a> ·
+  <a href="https://arxiv.org/abs/2611.38018">Technical report</a> ·
   <a href="https://www.llamaindex.ai/blog/introducing-ocria-nano-1">Blog post</a> ·
   <a href="https://developers.llamaindex.ai/liteparse/guides/ocria-nano/">Docs</a> ·
   <a href="https://github.com/run-llama/liteparse">LiteParse</a> ·
@@ -213,11 +213,13 @@ keeps its own license. See Attachment B of the license.
 ## Citation
 
 ```bibtex
-@techreport{markewich2026ocrianano1,
-  title       = {{OCRia-nano-1}: distilling a 4B document {VLM} into an 8.1M-parameter {CPU} pipeline},
-  author      = {Markewich, Logan},
-  institution = {LlamaIndex},
-  year        = {2026},
-  url         = {https://www.llamaindex.ai/ocria/ocria-nano-1-report.pdf},
+@misc{ocrianano1,
+      title={OCRia-nano-1: Fast, Accurate CPU Parsing with 8.1M Parameters}, 
+      author={Logan Markewich and Simon Suo},
+      year={2026},
+      eprint={2611.38018},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2611.38018}, 
 }
 ```
