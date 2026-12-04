@@ -13,6 +13,12 @@
       "rtl": "rec_rtl.onnx",
       "world": "rec_world.onnx"
     },
-    "layout": ["tablenet.onnx", "tablenet.bin"]
+    "layout": [
+      "tablenet.onnx",
+      "tablenet.bin"
+    ],
+    "recognizers_x86_no_vnni": {
+      "latin": "rec_latin.u8.onnx"
+    }
   }
 }

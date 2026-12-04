@@ -142,6 +142,7 @@ LiteParse's Markdown, text or JSON. With OCRia-nano-1:
 | Line detector | `det.onnx` | segmentation map of text lines, depthwise-separable | 0.08M |
 | Script router | `router.onnx` | picks a recognizer per line crop, and detects upside-down lines | 0.04M |
 | Latin recognizer | `rec_latin.onnx` | CTC, int8, supports 791 characters | 0.80M |
+| Latin recognizer (x86 without VNNI) | `rec_latin.u8.onnx` | the same model with uint8 weights, identical output; LiteParse loads it on x86-64 CPUs without VNNI, where int8 weights lose accuracy to 16-bit saturation | (same) |
 | World-script recognizer | `rec_world.onnx` | CTC, about 17 scripts | 0.98M |
 | RTL recognizer | `rec_rtl.onnx` | CTC, Arabic and Hebrew | 0.71M |
 | CJK recognizer | `rec_cjk.onnx` | CTC, Chinese, Japanese and Korean | 1.27M |
